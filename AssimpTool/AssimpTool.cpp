@@ -4,17 +4,17 @@
 
 void AssimpTool::Init()
 {
-	//{
-	//	shared_ptr<Converter> converter = make_shared<Converter>();
-	//	//FBX->Memory
-	//	converter->ReadAssetFile(L"House/House.fbx");
+	{
+		shared_ptr<Converter> converter = make_shared<Converter>();
+		//FBX->Memory
+		converter->ReadAssetFile(L"Tank/Tank.fbx");
 
-	//	//Memory->Custom Data(File)
-	//	converter->ExportMaterialData(L"House/House");
-	//	converter->ExportModelData(L"House/House");
-	//	
-	//	//Custom Data(File) -> Memory
-	//}
+		//Memory->Custom Data(File)
+		converter->ExportMaterialData(L"Tank/Tank");
+		converter->ExportModelData(L"Tank/Tank");
+		
+		//Custom Data(File) -> Memory
+	}
 
 	{
 		shared_ptr<Converter> converter = make_shared<Converter>();

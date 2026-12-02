@@ -3,6 +3,7 @@
 #include "Game.h"
 #include "AssimpTool.h"
 #include "StaticMeshDemo.h"
+#include "ImGUIDemo.h"
 
 int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine, int nShowCmd)
 {
@@ -14,7 +15,8 @@ int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine
 	desc.width = 800;
 	desc.height = 600;
 	desc.clearColor = Color(0.f, 0.f, 0.f, 0.f);
-	desc.app = make_shared<StaticMeshDemo>();
+	desc.app = make_shared<ImGUIDemo>();
+	//desc.app = make_shared<AssimpTool>();
 
 	GAME->Run(desc);
 
